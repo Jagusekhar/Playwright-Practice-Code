@@ -16,6 +16,6 @@ await page.locator('#country').selectOption({index: 4});
 await expect(page.locator('#country')).toHaveValue('france');
 
 }
-//sekhar git1
+//sekhar git check1
 
 )
